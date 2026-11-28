@@ -5,7 +5,7 @@ export const RESUME_DATA = {
   location: "Bengaluru, India",
 
   about:
-    "Currently a Staff Software Engineer at OKX with 7+ years of experience, including 4+ years at Google, where I've helped shape core Android features like Passkeys, Picture-in-Picture, and Per-App Language Preferences. My expertise lies in Kotlin, Jetpack Compose, MVVM, and scalable architecture, with a strong focus on building clean, performant, and maintainable applications. I've led teams, modernized legacy codebases, and delivered end-to-end solutions in remote-first environments. I'm also inclined towards the field of Frontend Development using Next, React and TypeScript.",
+    "Currently a Senior Mobile Engineer at Moniepoint with 7+ years of experience, including 4+ years at Google, where I've helped shape core Android features like Passkeys, Picture-in-Picture, and Per-App Language Preferences. My expertise lies in Kotlin, Jetpack Compose, MVVM, and scalable architecture, with a strong focus on building clean, performant, and maintainable applications. I've led teams, modernized legacy codebases, and delivered end-to-end solutions in remote-first environments. I'm also inclined towards the field of Frontend Development using Next, React and TypeScript.",
   summary:
     "As a Software Engineer with a background in Android development, I have a strong foundation in building scalable and maintainable applications. I am passionate about solving complex problems and continuously learning new technologies. My experience includes working with Kotlin, Java, Jetpack Compose, MVVM architecture, and various Android frameworks. I have a keen interest in exploring the latest advancements in Android development and contributing to open-source projects. Not limited to Android, I am also inclined towards the field of Frontend Development. I am always eager to take on new challenges and expand my skill set.",
   avatarUrl: "./NeelanshProfilePic.jpg",
@@ -174,29 +174,30 @@ export const RESUME_DATA = {
 
   experience: [
     {
-      company: "OKX",
-      position: "Staff Software Engineer (Android)",
-      logo: 'https://zengo.com/wp-content/uploads/OKEx_300x300@x2.png',
-      location: "Singapore",
+      company: "Moniepoint",
+      position: "Senior Mobile Engineer",
+      logo: 'https://media.licdn.com/dms/image/v2/D4D0BAQHI0H8VFKLMBg/company-logo_200_200/company-logo_200_200/0/1736336272051?e=2147483647&v=beta&t=PhAPi_0K5GWrx-xcOJHCJ8YFS-gu7s0EfF7AfquHWjU',
+      location: "Remote",
       startDate: "May 2026",
       endDate: "Present",
       description:
-        "Working on OKX's DeFi platform which accounted for 80% of company's revenue. Worked on implementing new feature for Crypto wallets and the new CeDeFi platform for OKX. Majorly focussed on implementing business logic and networking logic in Rust for common utilization between Android and iOS, and worked on E2Es using in Python to improve page coverage to 70% from 60%.",
+        "Building Android, iOS and POS experiences for Moniepoint's payments/banking ecosystems. Building production ready flutter and native code for shipping features weekly, while working on the migration of legacy codebase for micro-service architecture to monolith architecture. Contributing to AI adoption initiatives across Mobile and POS teams to improve developer productivity, while contributing to CI/CD improvements, automated testing workflows, and engineering best practices. Creating skills and agents for fellow developers to enhance model's chain of thoughts, optimize context window and improve output.",
       skills: [
         "Kotlin",
         "Jetpack Compose",
         "Rust",
         "Python",
-        "Web3",
-        "Crypto Wallets",
+        "Flutter",
+        "Dart",
         "MVVM",
         "Dagger-Hilt",
         "Coroutines",
       ],
       achievements: [
-        "Working OKX’s Web3 Android team, closely working on both DeFi and CeFi",
-        "Working the initiative of AI adoption for day to day developer productivity across both Android and iOS teams",
-        "Working on Crypto Wallets, Rust migrations for Logic Layer and Networking Layer, and E2E tests using Python",
+        "Building Android, iOS and POS experiences for Moniepoint’s payments and banking ecosystem, used by millions of users",
+        "Shipping production features weekly in Flutter and native Kotlin, while helping consolidate a legacy micro-service-based codebase into a single monolithic architecture to [reason, e.g. simplify releases and shared state]",
+        "Driving AI-assisted development workflows across Mobile and POS teams: built custom agent skills and agents that structure model reasoning and optimize context windows, adopted by 8-10 engineers",
+        "Contributing to CI/CD improvements, automated testing workflows and engineering best practices across teams"
       ],
     },
     {
@@ -230,7 +231,7 @@ export const RESUME_DATA = {
     {
       company: "Grab",
       position: "Software Engineer (Android) ",
-      logo: 'https://cdnlogo.com/logos/g/49/grab.svg',
+      logo: 'https://static.cdnlogo.com/logos/g/49/grab.svg',
       location: "Bengaluru, India",
       startDate: "May 2021",
       endDate: "Oct 2021",
